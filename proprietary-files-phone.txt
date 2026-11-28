@@ -517,8 +517,11 @@ odm/etc/hal_uuid_map_config.xml:vendor/etc/hal_uuid_map_config.xml;SYMLINK=hal_u
 odm/lib64/libsecurity_event_olc_vnd.so
 vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/hw/libEseUtils.so
-vendor/lib64/libGPQeSE.so
 vendor/lib64/libesesbprovision.so
+
+# Secure element - from CPH2745_16.0.10.601(EX01)
+# Later versions no longer power cycle a stuck eSE
+vendor/lib64/libGPQeSE.so|2218e787c98998a795181d732cbfe961f88dfa66
 
 # Touch
 odm/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service
